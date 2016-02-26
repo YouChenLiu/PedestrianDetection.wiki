@@ -1,1 +1,1 @@
-Welcome to the PedestrianDetection wiki!
+http://u0351801.myftp.org/class/annotated.html
